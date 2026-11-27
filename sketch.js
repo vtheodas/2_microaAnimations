@@ -9,7 +9,7 @@ function draw() {
     translate(c / 2, c / 2);//translates the origin point of the canvas to the center of the canvas, so that the spiral effect is drawn from the center of the canvas
     i = frameCount;//a variable that counts the frames drawn since the programme has started, 
     while (i-- > 1) {
-        fill((i * 5 + frameCount) % 360, 80, 100);//sets the fill color of the rectangles drawn based on the value of i and the frame count, creating a gradient effect as the rectangles are drawn in a circular motion around the origin point
+        fill((i * 5 + frameCount) % 360, 85, 100);//sets the fill color of the rectangles drawn based on the value of i and the frame count, creating a gradient effect as the rectangles are drawn in a circular motion around the origin point
         rotate(11);//rotates the canvas by 1 degree for each iteration of the while loop, creating a spiral effect as the rectangles are drawn in a circular motion around the origin point
         rect(c++ % i,//takes the value of c and calculates the shifting remainder of the x-coordinate, it then increases it by 1 so the y-coordinate calculation
              c-- % i,//takes the value of c and calculates the shifting remainder of the y-coordinate, it then decreases it by 1 so the x coordinate calculation quickly changes and creates a spiral effect
